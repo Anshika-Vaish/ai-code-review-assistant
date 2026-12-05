@@ -611,25 +611,6 @@ Current limitation:
 
 ---
 
-## 🚧 Future Enhancements
-
-This project is designed to evolve into a more complete AI-powered developer platform.
-
-| Enhancement | Description |
-|---|---|
-| Vector RAG | Integrate pgvector and semantic code retrieval |
-| GitHub Webhooks | Automatically trigger reviews on pull requests |
-| Automated PR Comments | Publish review findings as GitHub comments |
-| Spring Security | Add JWT authentication and authorization |
-| Async Processing | Use Kafka or RabbitMQ for review jobs |
-| Redis | Cache repeated requests and improve performance |
-| Observability | Add Prometheus, Grafana and distributed tracing |
-| CI/CD | Add automated testing and deployment pipelines |
-| Multi-language Support | Expand analysis beyond Java |
-| Review Dashboard | Build a frontend for review history and analytics |
-
----
-
 ## 👩‍💻 Author
 
 **Anshika Vaish**
