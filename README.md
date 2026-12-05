@@ -37,6 +37,3 @@ Knowledge snippets live in `knowledge_document`. Retrieval uses PostgreSQL full-
 
 ## Configuration
 `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL`, `GITHUB_TOKEN`, `SERVER_PORT`.
-
-## Before production
-Add authentication/authorization, rate limits, request size limits, secret manager, webhook signature validation, async PR jobs, retries, observability, Testcontainers and strict output schema validation. Treat repository text as untrusted prompt input. Never automatically execute generated code. Verify all AI findings manually.
